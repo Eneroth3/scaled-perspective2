@@ -20,10 +20,10 @@ module Eneroth
       File.join(PLUGIN_ROOT, "main")
     )
 
-    EXTENSION.creator     = "Eneroth"
+    EXTENSION.creator     = "Christina Eneroth"
     EXTENSION.description = "Set up scaled perspectives."
-    EXTENSION.version     = "1.0.1"
-    EXTENSION.copyright   = "2020, #{EXTENSION.creator}"
+    EXTENSION.version     = "1.0.2"
+    EXTENSION.copyright   = "Copyright 2019-2026 Christina Eneroth"
     Sketchup.register_extension(EXTENSION, true)
   end
 end
