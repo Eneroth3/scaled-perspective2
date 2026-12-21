@@ -23,7 +23,7 @@ module Eneroth
         if Sketchup.platform == :platform_win
           UI.openURL(path)
         else
-          system("open #{path.inspect}")
+          system("open", path.inspect)
         end
       end
     end
